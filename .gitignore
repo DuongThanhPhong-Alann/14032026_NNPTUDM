@@ -1,1 +1,4 @@
- 
+node_modules/
+keys/*.pem
+keys/*.key
+.env
